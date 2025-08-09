@@ -1,4 +1,4 @@
-"""
+r"""
 ⚠️  IMPORTANT – READ BEFORE RUNNING  ⚠️
 
 This script repairs the "MySQL shutdown unexpectedly" error in XAMPP
@@ -88,3 +88,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+
